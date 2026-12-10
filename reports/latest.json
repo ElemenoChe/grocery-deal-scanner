@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T15:04:57",
+  "generated": "2026-12-10T03:04:06",
   "stores": [
     "kroger",
     "costco"
@@ -81,8 +81,8 @@
       "best": {
         "store": "Kroger",
         "name": "Kroger\u00ae Grade A Large White Eggs",
-        "price": 8.29,
-        "regular_price": 8.29,
+        "price": 8.75,
+        "regular_price": 8.75,
         "size": "60 ct",
         "brand": "Kroger",
         "product_id": "0001111060914",
@@ -93,7 +93,7 @@
         "savings": 0.0,
         "on_sale": false,
         "unit_price": {
-          "value": 0.1382,
+          "value": 0.1458,
           "unit": "ct"
         }
       },
@@ -101,8 +101,8 @@
         {
           "store": "Kroger",
           "name": "Kroger\u00ae Grade A Large White Eggs",
-          "price": 2.49,
-          "regular_price": 2.49,
+          "price": 2.65,
+          "regular_price": 2.65,
           "size": "18 ct",
           "brand": "Kroger",
           "product_id": "0001111060933",
@@ -113,15 +113,15 @@
           "savings": 0.0,
           "on_sale": false,
           "unit_price": {
-            "value": 0.1383,
+            "value": 0.1472,
             "unit": "ct"
           }
         },
         {
           "store": "Kroger",
           "name": "Kroger\u00ae Grade A Large White Eggs",
-          "price": 1.69,
-          "regular_price": 1.69,
+          "price": 1.79,
+          "regular_price": 1.79,
           "size": "12 ct",
           "brand": "Kroger",
           "product_id": "0001111060903",
@@ -132,7 +132,7 @@
           "savings": 0.0,
           "on_sale": false,
           "unit_price": {
-            "value": 0.1408,
+            "value": 0.1492,
             "unit": "ct"
           }
         }
@@ -251,20 +251,20 @@
         },
         {
           "store": "Kroger",
-          "name": "Fresh Yellow Banana Peppers",
-          "price": 2.99,
-          "regular_price": 2.99,
+          "name": "Manzano Bananas",
+          "price": 0.99,
+          "regular_price": 0.99,
           "size": "1 lb",
           "brand": null,
-          "product_id": "0000000004678",
+          "product_id": "0000000004233",
           "valid_from": null,
           "valid_to": null,
-          "url": "https://www.kroger.com/p/0000000004678",
+          "url": "https://www.kroger.com/p/0000000004233",
           "notes": null,
           "savings": 0.0,
           "on_sale": false,
           "unit_price": {
-            "value": 0.1869,
+            "value": 0.0619,
             "unit": "oz"
           }
         }
@@ -365,25 +365,6 @@
         {
           "store": "Kroger",
           "name": "Kroger\u00ae 100% Colombian Medium Dark Roast Ground Coffee",
-          "price": 12.99,
-          "regular_price": 14.49,
-          "size": "24 oz",
-          "brand": "Kroger",
-          "product_id": "0001111001480",
-          "valid_from": null,
-          "valid_to": null,
-          "url": "https://www.kroger.com/p/0001111001480",
-          "notes": null,
-          "savings": 1.5,
-          "on_sale": true,
-          "unit_price": {
-            "value": 0.5413,
-            "unit": "oz"
-          }
-        },
-        {
-          "store": "Kroger",
-          "name": "Kroger\u00ae 100% Colombian Medium Dark Roast Ground Coffee",
           "price": 6.0,
           "regular_price": 6.0,
           "size": "11 oz",
@@ -397,6 +378,25 @@
           "on_sale": false,
           "unit_price": {
             "value": 0.5455,
+            "unit": "oz"
+          }
+        },
+        {
+          "store": "Kroger",
+          "name": "Maxwell House Original Roast Ground Coffee, Canister",
+          "price": 15.49,
+          "regular_price": 15.49,
+          "size": "27.5 oz",
+          "brand": "Maxwell House",
+          "product_id": "0004300009422",
+          "valid_from": null,
+          "valid_to": null,
+          "url": "https://www.kroger.com/p/0004300009422",
+          "notes": null,
+          "savings": 0.0,
+          "on_sale": false,
+          "unit_price": {
+            "value": 0.5633,
             "unit": "oz"
           }
         }
@@ -449,20 +449,20 @@
         },
         {
           "store": "Kroger",
-          "name": "Kroger\u00ae Creamy Peanut Butter",
-          "price": 2.59,
-          "regular_price": 2.59,
-          "size": "16 oz",
-          "brand": "Kroger",
-          "product_id": "0001111001618",
+          "name": "Peter Pan Creamy Peanut Butter, Gluten Free, 16.3 oz Jar",
+          "price": 2.49,
+          "regular_price": 2.79,
+          "size": "16.3 oz",
+          "brand": "Peter Pan",
+          "product_id": "0004530000549",
           "valid_from": null,
           "valid_to": null,
-          "url": "https://www.kroger.com/p/0001111001618",
+          "url": "https://www.kroger.com/p/0004530000549",
           "notes": null,
-          "savings": 0.0,
-          "on_sale": false,
+          "savings": 0.3,
+          "on_sale": true,
           "unit_price": {
-            "value": 0.1619,
+            "value": 0.1528,
             "unit": "oz"
           }
         }
@@ -581,20 +581,20 @@
         },
         {
           "store": "Kroger",
-          "name": "Kroger\u00ae Vanilla Blended Nonfat Greek Yogurt Tub",
-          "price": 4.29,
-          "regular_price": 4.29,
+          "name": "Simple Truth Organic\u00ae Plain Nonfat Greek Yogurt Tub",
+          "price": 4.99,
+          "regular_price": 4.99,
           "size": "32 oz",
-          "brand": "Kroger",
-          "product_id": "0001111010716",
+          "brand": "Simple Truth Organic",
+          "product_id": "0001111010760",
           "valid_from": null,
           "valid_to": null,
-          "url": "https://www.kroger.com/p/0001111010716",
+          "url": "https://www.kroger.com/p/0001111010760",
           "notes": null,
           "savings": 0.0,
           "on_sale": false,
           "unit_price": {
-            "value": 0.1341,
+            "value": 0.1559,
             "unit": "oz"
           }
         }
@@ -625,6 +625,22 @@
       "alternatives": [
         {
           "store": "Kroger",
+          "name": "Sparkle\u00ae Tear-A-Square\u00ae Customizable Sheet Size Paper Towels Double Rolls",
+          "price": 3.79,
+          "regular_price": 3.79,
+          "size": "2 rolls",
+          "brand": "Sparkle",
+          "product_id": "0003040022272",
+          "valid_from": null,
+          "valid_to": null,
+          "url": "https://www.kroger.com/p/0003040022272",
+          "notes": null,
+          "savings": 0.0,
+          "on_sale": false,
+          "unit_price": null
+        },
+        {
+          "store": "Kroger",
           "name": "Kroger\u00ae Ultra Paper Towels With Absorbing Power Triple Rolls",
           "price": 6.49,
           "regular_price": 6.49,
@@ -634,22 +650,6 @@
           "valid_from": null,
           "valid_to": null,
           "url": "https://www.kroger.com/p/0001111014184",
-          "notes": null,
-          "savings": 0.0,
-          "on_sale": false,
-          "unit_price": null
-        },
-        {
-          "store": "Kroger",
-          "name": "Kroger\u00ae Ultra Paper Towels With Absorbing Power Double Rolls",
-          "price": 7.99,
-          "regular_price": 7.99,
-          "size": "4 rolls",
-          "brand": "Kroger",
-          "product_id": "0001111014185",
-          "valid_from": null,
-          "valid_to": null,
-          "url": "https://www.kroger.com/p/0001111014185",
           "notes": null,
           "savings": 0.0,
           "on_sale": false,
